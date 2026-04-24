@@ -1,10 +1,10 @@
-# LeetCode Solutions 
+# DSA Solutions
 
-This repository contains solutions to various LeetCode problems. The purpose of this collection is to practice problem-solving, improve coding skills, and prepare for technical interviews.
+This repository contains solutions to various data structure and algorithm problems from different competitive programming platforms. The purpose of this collection is to practice problem-solving, improve coding skills, and prepare for technical interviews.
 
 ## Structure
 
-* Each problem is organized in its own folder named after the problem number and title.
+* Each problem is organized in its own folder named after the problem number or title.
 * Solutions are provided in Python and Go, where applicable.
 * Some folders include additional files such as logic explanations or test cases.
 
@@ -12,7 +12,7 @@ This repository contains solutions to various LeetCode problems. The purpose of 
 
 * Strengthen understanding of data structures and algorithms.
 * Practice problem-solving under time constraints similar to coding interviews.
-* Build a reference collection for common interview patterns.
+* Build a reference collection for common problem patterns.
 * Gain proficiency in Python and Go for algorithmic challenges.
 
 ## Usage
@@ -34,5 +34,5 @@ This repository contains solutions to various LeetCode problems. The purpose of 
 
 ## Contact
 
-* For questions or clarifications, refer to the problem descriptions on LeetCode.
-* This repository is not affiliated with LeetCode, it is a personal study project.
+* For questions or clarifications, refer to the problem descriptions on the respective platforms.
+* This repository is a personal study project and is not affiliated with any platform.
