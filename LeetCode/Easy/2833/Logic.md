@@ -2,9 +2,11 @@
 1.Distance depends only on net movement.
 - The furthest distance from the origin is determined by the absolute difference between left and right moves.
 - Example: LLR results in net movement 2 - 1 = 1 to the left, distance = 1.
+
 2.Underscores (_) are flexible.
 - To maximize distance, every '_' should be replaced with the move that extends the net difference in the current dominant direction.
 - Essentially, they all contribute positively to the distance.
+
 3.Formula for maximum distance:
 - Let left = count of 'L'
 - Let right = count of 'R'
